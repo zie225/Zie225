@@ -223,17 +223,17 @@ Mon travail allie **modélisation prédictive avancée, pipelines de données ma
 Les indicateurs suivants sont générés et actualisés automatiquement :
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/zie225/Zie225/master/profile/stats.svg?v=fcce5ea54ab82679" alt="Zie Mamadou GitHub Stats"/>
+  <img width="100%" src="https://raw.githubusercontent.com/zie225/Zie225/master/profile/stats.svg?v=dbb8ba4f849423e4" alt="Zie Mamadou GitHub Stats"/>
 </p>
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/zie225/Zie225/master/profile/streak.svg?v=9bd7025a9cc69e56" alt="Zie Mamadou GitHub Streak and contribution activity"/>
+  <img width="100%" src="https://raw.githubusercontent.com/zie225/Zie225/master/profile/streak.svg?v=94f21fe6b1382bce" alt="Zie Mamadou GitHub Streak and contribution activity"/>
 </p>
 
 <details>
 <summary><b>Répartition des langages sur l'ensemble des dépôts</b></summary>
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/zie225/Zie225/master/profile/top-langs.svg?v=2b2f59d5d8aee057" alt="Zie Mamadou Top Languages"/>
+  <img width="100%" src="https://raw.githubusercontent.com/zie225/Zie225/master/profile/top-langs.svg?v=0c0f180df16fe1c9" alt="Zie Mamadou Top Languages"/>
 </p>
 
 > *Les pourcentages sont calculés en fonction du langage principal de chaque dépôt public (hors forks).*
@@ -261,7 +261,7 @@ Les indicateurs suivants sont générés et actualisés automatiquement :
 
 | Repository | Main language | Last push |
 | :--- | :--- | :--- |
-| <a href="https://github.com/zie225/Github_profile_Mamadou">Github&#95;profile&#95;Mamadou</a> | Jupyter Notebook | 2026-12-20 |
+| <a href="https://github.com/zie225/Github_profile_Mamadou">Github&#95;profile&#95;Mamadou</a> | Jupyter Notebook | 2026-12-21 |
 | <a href="https://github.com/zie225/counting_people">counting&#95;people</a> | Not specified | 2025-05-02 |
 | <a href="https://github.com/zie225/-Voting-Bagging-random-forest">-Voting-Bagging-random-forest</a> | Jupyter Notebook | 2023-09-28 |
 | <a href="https://github.com/zie225/etl_airflow">etl&#95;airflow</a> | Jupyter Notebook | 2023-09-10 |
